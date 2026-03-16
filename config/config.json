@@ -1,0 +1,41 @@
+{
+  "joyconcal_path": "config/joyconcal.json",
+  "hands": {
+    "left": {
+      "invert_x": false,
+      "invert_y": true,
+      "analog_deadzone": 0.08,
+      "button_bindings": {
+        "minus": "system",
+        "capture": "menu",
+        "zl": "trigger_click",
+        "l": "grip",
+        "stick": "thumbstick_click",
+        "up": "y",
+        "down": "a",
+        "left": "x",
+        "right": "b",
+        "sl": "unuse",
+        "sr": "unuse"
+      }
+    },
+    "right": {
+      "invert_x": false,
+      "invert_y": true,
+      "analog_deadzone": 0.08,
+      "button_bindings": {
+        "plus": "system",
+        "home": "menu",
+        "zr": "trigger_click",
+        "r": "grip",
+        "stick": "thumbstick_click",
+        "x": "y",
+        "b": "a",
+        "y": "x",
+        "a": "b",
+        "sl": "unuse",
+        "sr": "unuse"
+      }
+    }
+  }
+}

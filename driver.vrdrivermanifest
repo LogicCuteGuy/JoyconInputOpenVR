@@ -1,0 +1,10 @@
+{
+  "alwaysActivate": true,
+  "name": "joyconinput",
+  "resourceOnly": false,
+  "directory": ".",
+  "hmd_presence": [],
+  "interfaces": {
+    "IServerTrackedDeviceProvider": "IServerTrackedDeviceProvider_005"
+  }
+}
